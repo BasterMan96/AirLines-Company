@@ -1,0 +1,163 @@
+.selectedServices {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  padding: var(--spacing-lg);
+  border: 1px solid var(--border-color);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-lg);
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+.clearButton {
+  padding: var(--spacing-xs) var(--spacing-sm);
+  background: none;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background-color: rgba(234, 67, 53, 0.1);
+    border-color: var(--danger-color);
+    color: var(--danger-color);
+  }
+}
+
+.emptyState {
+  text-align: center;
+  padding: var(--spacing-xl) 0;
+  color: var(--text-secondary);
+}
+
+.hint {
+  font-size: 0.9rem;
+  margin-top: var(--spacing-xs);
+  opacity: 0.7;
+}
+
+.list {
+  list-style: none;
+  margin-bottom: var(--spacing-lg);
+}
+
+.listItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-md) 0;
+  border-bottom: 1px solid var(--border-color);
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.serviceInfo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.serviceName {
+  font-weight: 500;
+  color: var(--text-color);
+}
+
+.servicePrice {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.removeButton {
+  width: 32px;
+  height: 32px;
+  background: none;
+  border: 1px solid var(--border-color);
+  border-radius: 50%;
+  color: var(--text-secondary);
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &:hover {
+    background-color: rgba(234, 67, 53, 0.1);
+    border-color: var(--danger-color);
+    color: var(--danger-color);
+  }
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-lg) 0;
+  border-top: 2px solid var(--border-color);
+  margin-bottom: var(--spacing-lg);
+}
+
+.totalLabel {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--text-color);
+}
+
+.totalAmount {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-color);
+}
+
+.orderButton {
+  width: 100%;
+  padding: var(--spacing-md);
+  background-color: var(--success-color);
+  color: white;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+
+  &:hover {
+    background-color: darken(#34a853, 10%);
+  }
+
+  &:active {
+    transform: translateY(1px);
+  }
+}
+
+@media (max-width: 768px) {
+  .selectedServices {
+    padding: var(--spacing-md);
+  }
+
+  .title {
+    font-size: 1.3rem;
+  }
+
+  .totalAmount {
+    font-size: 1.3rem;
+  }
+
+  .orderButton {
+    padding: var(--spacing-sm);
+    font-size: 1rem;
+  }
+}

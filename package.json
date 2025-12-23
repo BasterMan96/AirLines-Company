@@ -1,0 +1,25 @@
+{
+  "name": "avia-services-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.x",
+    "react": "18.x",
+    "react-dom": "18.x",
+    "sass": "^1.69.0"
+  },
+  "devDependencies": {
+    "@types/node": "20.x",
+    "@types/react": "18.x",
+    "@types/react-dom": "18.x",
+    "typescript": "5.x",
+    "eslint": "8.x",
+    "eslint-config-next": "14.x"
+  }
+}
